@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "gopls": {
+      "command": "go",
+      "args": [
+        "run",
+        "golang.org/x/tools/gopls@latest",
+        "mcp"
+      ]
+    },
+    "doc_serve": {
+      "command": "/Users/rnk/ai-tools/bin/doc-serve-mcp",
+      "args": [
+        "--config",
+        "/Users/rnk/ai-tools/configs/config.yaml"
+      ]
+    }
+  }
+}

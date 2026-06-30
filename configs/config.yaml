@@ -1,0 +1,16 @@
+# Example configuration for doc-serve-mcp.
+#
+# Setup:
+#   cp configs/config.yaml config.yaml
+#   # Edit config.yaml — replace paths below with absolute paths on your machine.
+#
+# Quick start with repo sample docs (replace REPO_ROOT with your clone path):
+#   documents:
+#     - REPO_ROOT/test/testdata/urls.md
+#     - REPO_ROOT/test/testdata/config.md
+
+documents:
+  - /Users/rnk/ai-tools/test/testdata/urls.md
+  - /Users/rnk/ai-tools/test/testdata/config.md
+
+refreshInterval: 60
